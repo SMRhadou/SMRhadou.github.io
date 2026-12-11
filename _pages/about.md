@@ -21,7 +21,7 @@ __
 
 <u><b>News</b></u>
 <br><b>Nov 2026:</b> I was named <b>a rising star in EECS</b> by the University of Washington.
-<br><b>Oct. 2026:</b> Let us tell you where the graph should go in graph diffusion models, <a href="https://arxiv.org/pdf/2610.17282">Colored Graph Signal Diffusion Models</a>.
+<br><b>Oct. 2026:</b> Let us tell you where the graph should go in graph diffusion models: <a href="https://arxiv.org/pdf/2610.17282">Colored Graph Signal Diffusion Models</a>.
 <br><b>Jul. 2026:</b> One more preprint is out, <a href="https://arxiv.org/pdf/2607.06833">Generative Diffusion Models of Stochastic Graph Signals</a>.
 <br><b>Jun. 2026:</b> Wanna enforce constraints during generation? Here is how: <a href="https://arxiv.org/abs/2606.17192">Constrained Diffusion Models with Primal-Dual Inference</a>. 
 <br><b>Apr. 2026:</b><a href="https://bit.ly/4r8BjS2"> A constrained optimization perspective of unrolled transformers</a> has been accepted to ICML as a <b>Spotlight!</b>
