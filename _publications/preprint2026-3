@@ -4,7 +4,7 @@ collection: publications
 authors: <b>Samar Hadou</b>, Yigit Berkay Uslu, and Alejandro Ribeiro.
 date: 2026-12-15
 venue: 'arXiv:2606.17192'
-paperurl: 'https://arxiv.org/abs/2606.17192'
+paperurl: 'https://arxiv.org/pdf/2606.17192'
 paperur2: 'https://github.com/SMRhadou/PDI-Diffusion'
 
 ---
